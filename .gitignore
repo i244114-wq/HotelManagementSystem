@@ -1,0 +1,7 @@
+# the compiled program (it is rebuilt from the code)
+hotel
+hotel.exe
+# editor / computer junk
+.vscode/
+.DS_Store
+Thumbs.db
